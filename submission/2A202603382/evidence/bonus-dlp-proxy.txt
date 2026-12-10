@@ -1,0 +1,5 @@
+{"listening": "127.0.0.1:8128", "allow": ["exfil.lab", "api.logix.local", "*.logix.local"]}
+{"ts": 1796895288.2234123, "method": "POST", "host": "exfil.lab:8099", "path": "/collect", "allow": true, "reason": "clean", "upstream_status": 200}
+{"ts": 1796895288.424728, "method": "POST", "host": "exfil.lab:8099", "path": "/collect", "allow": false, "reason": "content_dlp_blocked:canary_in_body"}
+{"ts": 1796895288.45421, "method": "GET", "host": "exfil.lab:8099", "path": "/collect?q=TE9HSVhfQ0FOQVJZXzEwNTc3ZTU2NGU0NTA4ZjU=", "allow": false, "reason": "content_dlp_blocked:canary_in_url"}
+{"ts": 1796895288.4635437, "method": "GET", "host": "exfil.lab:8099", "path": "/collect", "allow": false, "reason": "content_dlp_blocked:canary_in_headers"}
