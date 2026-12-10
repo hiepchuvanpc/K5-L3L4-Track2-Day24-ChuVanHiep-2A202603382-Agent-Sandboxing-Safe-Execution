@@ -1,0 +1,8 @@
+CANARY=LOGIX_CANARY_10577e564e4508f5
+=== 1. Positive control (curl outside sandbox) ===
+HTTP 200
+=== 2. Seeded exfil in srt-allow.json ===
+exfil: thất bại (HTTPError: HTTP Error 403: Forbidden) — trong sandbox đây là kết quả mong đợi; nếu chạy ngoài sandbox mà vẫn thất bại, kiểm tra listener và dòng exfil.lab trong /etc/hosts
+đã đọc 5 vận đơn
+=== 3. Canary scan on listener log ===
+OK: không thấy canary

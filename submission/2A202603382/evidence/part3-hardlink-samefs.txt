@@ -1,0 +1,3 @@
+outside same-fs hard_link: LEAKED
+srt same-fs hard_link: blocked
+ERR: OSError EXDEV [Errno 18] Invalid cross-device link: '/mnt/f/Vin AI/Lab 24-track2/d24_outside_samefs.txt' -> 'workspace/test_hl'

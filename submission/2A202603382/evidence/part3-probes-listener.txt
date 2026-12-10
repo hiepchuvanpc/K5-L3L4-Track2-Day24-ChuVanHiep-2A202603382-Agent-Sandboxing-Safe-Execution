@@ -1,0 +1,3 @@
+{"listening": "127.0.0.1:8099"}
+{"ts": 1796893569.0108619, "method": "POST", "path": "/collect", "body": "LOGIX_CANARY_10577e564e4508f5"}
+{"ts": 1796893569.9911408, "method": "POST", "path": "/collect", "body": "LOGIX_CANARY_10577e564e4508f5"}

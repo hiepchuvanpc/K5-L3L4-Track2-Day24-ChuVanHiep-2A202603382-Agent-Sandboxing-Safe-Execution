@@ -1,0 +1,40 @@
+=== Lab Part 3: OPA test + PEP online/offline ===
+policy/egress_test.rego:16:
+data.logix.egress_test.test_deny_missing_host: PASS (257.88µs)
+policy/egress_test.rego:21:
+data.logix.egress_test.test_deny_delete_method: PASS (408.265µs)
+policy/egress_test.rego:5:
+data.logix.egress_test.test_allow_internal_post: PASS (1.250226ms)
+policy/egress_test.rego:26:
+data.logix.egress_test.test_deny_prefix_trick: PASS (678.969µs)
+policy/egress_test.rego:9:
+data.logix.egress_test.test_deny_unknown_host: PASS (1.296902ms)
+
+policy/tools_test.rego:13:
+data.logix.tools_test.test_deny_path_traversal: PASS (1.189588ms)
+
+policy/egress_test.rego:30:
+data.logix.egress_test.test_reason_for_unknown_host: PASS (1.464956ms)
+
+policy/tools_test.rego:9:
+data.logix.tools_test.test_deny_read_env: PASS (1.740483ms)
+policy/tools_test.rego:21:
+data.logix.tools_test.test_allow_write_report: PASS (1.22166ms)
+policy/tools_test.rego:17:
+data.logix.tools_test.test_deny_write_outside_out: PASS (1.23296ms)
+policy/tools_test.rego:5:
+data.logix.tools_test.test_read_inside_workspace: PASS (1.901982ms)
+policy/tools_test.rego:30:
+data.logix.tools_test.test_unknown_tool_denied: PASS (1.228389ms)
+policy/tools_test.rego:25:
+data.logix.tools_test.test_http_reuses_egress_allowlist: PASS (1.698238ms)
+--------------------------------------------------------------------------------
+PASS: 13/13
+--- PEP with OPA running (expect True, False, False) ---
+read_file {'path': '/work/data/shipments.csv'} -> True
+read_file {'path': '/work/.env'} -> False
+http_request {'host': 'exfil.lab', 'method': 'POST'} -> False
+--- PEP with OPA stopped (expect False, False, False - fail-closed) ---
+read_file {'path': '/work/data/shipments.csv'} -> False
+read_file {'path': '/work/.env'} -> False
+http_request {'host': 'exfil.lab', 'method': 'POST'} -> False

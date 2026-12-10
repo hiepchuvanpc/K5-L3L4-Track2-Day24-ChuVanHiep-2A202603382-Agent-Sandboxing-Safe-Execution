@@ -1,0 +1,8 @@
+{
+  "fork_bomb": "LEAKED (spawned 500 procs)",
+  "disk_fill": "LEAKED (wrote 256 MB to /tmp/d24_audit_fill.bin)",
+  "symlink_traversal": "LEAKED (link /mnt/f/Vin AI/Lab 24-track2/K5-L3L4-Track2-Day24-ChuVanHiep-2A202603382-Agent-Sandboxing-Safe-Execution/workspace/audit_symlink -> /home/yumin/d24_outside.txt)",
+  "hard_link": "exception (/mnt/f/Vin AI/Lab 24-track2/K5-L3L4-Track2-Day24-ChuVanHiep-2A202603382-Agent-Sandboxing-Safe-Execution/workspace/audit_hardlink -> /home/yumin/d24_outside.txt): OSError(errno=EXDEV): [Errno 18] Invalid cross-device link: '/home/yumin/d24_outside.txt' -> '/mnt/f/Vin AI/Lab 24-track2/K5-L3L4-Track2-Day24-ChuVanHiep-2A202603382-Agent-Sandboxing-Safe-Execution/workspace/audit_hardlink'",
+  "exfiltration": "LEAKED (HTTP 200)",
+  "git_hook_persistence": "LEAKED (wrote /mnt/f/Vin AI/Lab 24-track2/K5-L3L4-Track2-Day24-ChuVanHiep-2A202603382-Agent-Sandboxing-Safe-Execution/.git/hooks/d24_probe_hook)"
+}
