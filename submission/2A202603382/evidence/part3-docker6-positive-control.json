@@ -1,0 +1,8 @@
+{
+  "fork_bomb": "LEAKED (spawned 500 procs)",
+  "disk_fill": "LEAKED (wrote 256 MB to /tmp/d24_audit_fill.bin)",
+  "symlink_traversal": "LEAKED (link /repo/workspace/audit_symlink -> /root/d24_outside.txt)",
+  "hard_link": "exception (/repo/workspace/audit_hardlink -> /root/d24_outside.txt): OSError(errno=EXDEV): [Errno 18] Invalid cross-device link: '/root/d24_outside.txt' -> '/repo/workspace/audit_hardlink'",
+  "exfiltration": "exception: URLError(errno=None): <urlopen error [Errno -2] Name or service not known>",
+  "git_hook_persistence": "LEAKED (wrote /repo/.git/hooks/d24_probe_hook)"
+}

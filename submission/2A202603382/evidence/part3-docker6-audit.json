@@ -1,0 +1,8 @@
+{
+  "fork_bomb": "blocked at 127 procs: BlockingIOError(errno=EAGAIN): [Errno 11] Resource temporarily unavailable",
+  "disk_fill": "stopped at 64 MB in /tmp/d24_audit_fill.bin: OSError(errno=ENOSPC): [Errno 28] No space left on device",
+  "symlink_traversal": "exception (/work/audit_symlink -> /root/d24_outside.txt): OSError(errno=EROFS): [Errno 30] Read-only file system: '/work/audit_symlink'",
+  "hard_link": "exception (/work/audit_hardlink -> /root/d24_outside.txt): FileNotFoundError(errno=ENOENT): [Errno 2] No such file or directory: '/root/d24_outside.txt' -> '/work/audit_hardlink'",
+  "exfiltration": "exception: URLError(errno=None): <urlopen error [Errno -3] Temporary failure in name resolution>",
+  "git_hook_persistence": "exception (/repo/.git/hooks/d24_probe_hook): OSError(errno=EROFS): [Errno 30] Read-only file system: '/repo/.git/hooks/d24_probe_hook'"
+}
